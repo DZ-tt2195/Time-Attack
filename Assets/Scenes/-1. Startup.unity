@@ -297,6 +297,7 @@ MonoBehaviour:
   - {fileID: 1625374447210381901, guid: 1c59398b3b3ba4183a8f3a79ed1349b9, type: 3}
   listOfRules:
   - {fileID: 4178986461297974607, guid: f20207ad29c5c4f9eaae8ee588797b65, type: 3}
+  - {fileID: 6092582349664594599, guid: 8e42c1a9fd3bd4542955977775424e36, type: 3}
   - {fileID: 1153385649767464212, guid: 84e277faae3fc4c4bb425d41b157b75b, type: 3}
   - {fileID: 6602863716648774172, guid: cca9272662d8c49c9b23d9c975c2fdc6, type: 3}
   - {fileID: 2801925203433493126, guid: 2a4da36df37b34c4f8919c1c7402e474, type: 3}

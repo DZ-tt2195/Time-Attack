@@ -1,6 +1,6 @@
 Description	Bullet hell game where enemies keep shooting until you finish the entire wave.
 Designer	by Thomas Tang (DZ)
-Last_Update	Last Updated: Oct 29, 2026
+Last_Update	Last Updated: FUTURE
 Update_History	Update History
 Upload_Translation	Upload Translation
 Download_English	Download English
@@ -72,6 +72,8 @@ Aimed	Aimed
 Aimed_Text	[$Time$] Your clock hands either point in the same direction, or separate.
 Flags	Flags
 Flags_Text	[$Time$] Touch all $Num$ Flags in time to gain $Energy$ Energy.
+Barrier	Barrier
+Barrier_Text	[$Time$] Purple barriers close in on you; escape through the white line.
 Update_0	Dec 15, 2025
 Update_0_Text	Fixed Endless level\nNerfed Snowflake\nPlayer is briefly immune to damage when a new wave spawns\nNerfed juggle challenge (only 1 ball to juggle)\nReordered some waves in Enemy Rush
 Update_1	Dec 17, 2025
@@ -92,3 +94,5 @@ Update_8	Aug 17, 2026
 Update_8_Text	Hidden optional stuff on the title screen behind the extras button \nYou customize rules on title screen instead \nThe game will remember which rules you chose
 Update_9	Oct 29, 2026
 Update_9_Text	Added 5 more Rules \nTweaked some existing Rules \nYou can clear all selected rules in the customizer
+Update_10	FUTURE
+Update_10_Text	

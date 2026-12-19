@@ -10,6 +10,7 @@ public class RulesDisplay : MonoBehaviour
 
     public void AssignRule(Rule rule)
     {
+        this.transform.localScale = Vector3.one;
         this.gameObject.SetActive(true);
         nameText.text = Translator.inst.Translate(rule.name);
         descriptionText.text = rule.MyText;

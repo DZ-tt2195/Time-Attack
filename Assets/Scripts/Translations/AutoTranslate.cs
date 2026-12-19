@@ -74,6 +74,8 @@ public static string Aimed () => Translator.inst.Translate("Aimed", new() {});
 public static string Aimed_Text (string Time) => Translator.inst.Translate("Aimed_Text", new() {("Time", Time)});
 public static string Flags () => Translator.inst.Translate("Flags", new() {});
 public static string Flags_Text (string Time,string Num,string Energy) => Translator.inst.Translate("Flags_Text", new() {("Time", Time),("Num", Num),("Energy", Energy)});
+public static string Barrier () => Translator.inst.Translate("Barrier", new() {});
+public static string Barrier_Text (string Time) => Translator.inst.Translate("Barrier_Text", new() {("Time", Time)});
 public static string Update_0 () => Translator.inst.Translate("Update_0", new() {});
 public static string Update_0_Text () => Translator.inst.Translate("Update_0_Text", new() {});
 public static string Update_1 () => Translator.inst.Translate("Update_1", new() {});
@@ -94,4 +96,6 @@ public static string Update_8 () => Translator.inst.Translate("Update_8", new() 
 public static string Update_8_Text () => Translator.inst.Translate("Update_8_Text", new() {});
 public static string Update_9 () => Translator.inst.Translate("Update_9", new() {});
 public static string Update_9_Text () => Translator.inst.Translate("Update_9_Text", new() {});
+public static string Update_10 () => Translator.inst.Translate("Update_10", new() {});
+public static string Update_10_Text () => Translator.inst.Translate("Update_10_Text", new() {});
 }

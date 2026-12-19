@@ -94,7 +94,9 @@ public class WaveManager : MonoBehaviour
 
         state = GameState.Setup;
         gameTimer = new Stopwatch();
-
+    }
+    void Start()
+    {
         if (GameFiles.inst.CurrentLevel().includeRules)
         {
             List<Rule> selectedRules = GameFiles.inst.SavedRules().ToList();
@@ -104,7 +106,7 @@ public class WaveManager : MonoBehaviour
                 newRule.AssignSlider(rulesSliders[i]);
                 displaysOnScreen[i].AssignRule(newRule);
             }
-        }
+        }        
     }
     public void BeginGame()
     {
